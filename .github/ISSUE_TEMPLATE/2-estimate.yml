@@ -1,0 +1,34 @@
+name: Bad estimate
+description: The time on the card was far off.
+title: "[Estimate] "
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Times are enough: please leave out prompts, code and anything private."
+  - type: input
+    id: shown
+    attributes:
+      label: What did the card say?
+      placeholder: about 3 min more, maybe 5 min
+    validations: { required: true }
+  - type: input
+    id: actual
+    attributes:
+      label: How much longer did Claude really take?
+      placeholder: about 12 min
+    validations: { required: true }
+  - type: input
+    id: step
+    attributes:
+      label: Did the card show a step?
+      placeholder: step 1 of 4, or none
+  - type: dropdown
+    id: learning
+    attributes:
+      label: Did it say "still learning"?
+      options: ["Yes", "No", Not sure]
+  - type: input
+    id: kind
+    attributes:
+      label: What kind of task was it, in general?
+      placeholder: fixing tests, research, a long command

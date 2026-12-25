@@ -1,0 +1,16 @@
+name: Exercise or feature idea
+description: Suggest an exercise, a setting or something else.
+title: "[Idea] "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: For an exercise, add the usual amount, how to do it, and the body areas it loads.
+    validations: { required: true }
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Would you like to build it?
+      options:
+        - label: I would like to work on this

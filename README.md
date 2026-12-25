@@ -93,12 +93,9 @@ Everything stays on your computer, in Claude Code's plugin storage. Spotter make
 
 It stores how many seconds past turns took, the sets you logged, your settings and own exercises, and your badges. It does not store or use the text of your prompts, Claude's answers, or the words on Claude's task list; it only reads whether each step is done.
 
-## Development
+## Help test or build it
 
-```
-claude plugin validate spotter
-claude plugin test spotter
-```
+Testers are welcome, especially on macOS and Linux, and so are contributors. [CONTRIBUTING.md](CONTRIBUTING.md) explains both. To report a problem or a bad estimate, [open an issue](https://github.com/joshishreyans/spotter/issues/new/choose).
 
 ## License
 

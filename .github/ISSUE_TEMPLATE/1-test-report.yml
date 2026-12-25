@@ -1,0 +1,36 @@
+name: Test report or bug
+description: Say how Spotter worked on your computer, good or bad.
+title: "[Report] "
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Please leave out prompts, code and anything private."
+  - type: dropdown
+    id: result
+    attributes:
+      label: How did it go?
+      options: [It worked, Something went wrong]
+    validations: { required: true }
+  - type: dropdown
+    id: system
+    attributes:
+      label: Operating system
+      options: [macOS, Linux, Windows, Other]
+    validations: { required: true }
+  - type: dropdown
+    id: app
+    attributes:
+      label: Where do you use Claude Code?
+      options: [Terminal, Desktop app, VS Code, Mobile, Other]
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Claude Code version
+      description: Run `claude --version` if you can.
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      description: For a problem, add what you expected and how to make it happen again.
+    validations: { required: true }
