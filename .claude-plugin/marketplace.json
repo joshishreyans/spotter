@@ -1,0 +1,11 @@
+{
+  "name": "Pluginator",
+  "owner": { "name": "Shreyans Joshi" },
+  "plugins": [
+    {
+      "name": "spotter",
+      "source": "./spotter",
+      "description": "Offers a short exercise set sized to the time Claude is likely to stay busy."
+    }
+  ]
+}

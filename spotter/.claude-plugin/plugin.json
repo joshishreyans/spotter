@@ -1,0 +1,8 @@
+{
+  "name": "spotter",
+  "version": "0.1.0",
+  "description": "Offers a short exercise set sized to the time Claude is likely to stay busy.",
+  "author": { "name": "Shreyans Joshi" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
